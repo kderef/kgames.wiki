@@ -196,7 +196,7 @@ fn color(r: f32, g: f32, b: f32, a: f32) -> Color
 ```
 
 ### Types
-```
+```rust
 type Vec2    = ...;
 type Vec3    = ...;
 type Rect    = ...;
