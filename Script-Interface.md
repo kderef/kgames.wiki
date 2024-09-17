@@ -5,7 +5,7 @@ It also exposes a list of constants (KeyCode, Color, Vec2, Rect, ...), for easy 
 
 ## Interface
 
-```rust
+```haskell
 /*** KeyCodes ***/
 const KEY_SPACE = ...;
 const KEY_APOSTROPHE = ...;
@@ -128,9 +128,7 @@ const KEY_RIGHTALT = ...;
 const KEY_RIGHTSUPER = ...;
 const KEY_MENU = ...;
 const KEY_UNKOWN= ...;
-
-
-/*** Colors ***/
+const /*** Colors ***/= ...;
 const LIGHTGRAY  = ...;
 const GRAY       = ...;
 const DARKGRAY   = ...;
@@ -181,12 +179,31 @@ fn last_keypress() -> Option<Key>
 fn key_down(key: Key) -> bool
 fn key_pressed(key: Key) -> bool
 fn key_released(key: Key) -> bool
-fn mouse_down(mb: MouseButton) -> bool
-fn mouse_pressed(mb: MouseButton) -> bool
-fn mouse_released(mb: MouseButton) -> bool
+fn mouse_down(mb: Mouse) -> bool
+fn mouse_pressed(mb: Mouse) -> bool
+fn mouse_released(mb: Mouse) -> bool
 fn fps() -> i32
 fn vec2(x: f32, y: f32) -> Vec2
 fn vec3(x: f32, y: f32, z: f32) -> Vec3
 fn rect(x: f32, y: f32, w: f32, h: f32) -> Rect
 fn color(r: f32, g: f32, b: f32, a: f32) -> Color
+
+/*** Types ***/
+type Vec2    = ...;
+type Vec3    = ...;
+type Rect    = ...;
+type Color   = ...;
+type Key     = ...;
+type Texture = ...;
+type Mouse   = ...;
+
+/*** Methods ***/
+impl Texture {
+	fn width(this) -> f32
+	fn height(this) -> f32
+}
+impl Rect {
+	fn size(this) -> Vec2
+	fn center(this) -> Vec2
+}
 ```
