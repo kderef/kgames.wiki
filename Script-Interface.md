@@ -198,7 +198,7 @@ fn color(r: f32, g: f32, b: f32, a: f32) -> Color
 ### Types
 ```rust
 // Structs
-struct Vec2. { x: f32, y: f32 }
+struct Vec2  { x: f32, y: f32 }
 struct Vec3  { x: f32, y: f32, z: f32 }
 struct Rect  { x: f32, y: f23, w: f32, h: f32 }
 struct Color { r: f32, g: f23, b: f32, a: f32 }
