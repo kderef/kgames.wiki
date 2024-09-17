@@ -5,7 +5,7 @@ It also exposes a list of constants (KeyCode, Color, Vec2, Rect, ...), for easy 
 
 ## Interface
 
-```haskell
+```rust
 /*** KeyCodes ***/
 const KEY_SPACE = ...;
 const KEY_APOSTROPHE = ...;
