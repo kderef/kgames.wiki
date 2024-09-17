@@ -5,8 +5,9 @@ It also exposes a list of constants (KeyCode, Color, Vec2, Rect, ...), for easy 
 
 ## Interface
 
+
+### Keys
 ```rust
-/*** KeyCodes ***/
 const KEY_SPACE = ...;
 const KEY_APOSTROPHE = ...;
 const KEY_COMMA = ...;
@@ -128,7 +129,10 @@ const KEY_RIGHTALT = ...;
 const KEY_RIGHTSUPER = ...;
 const KEY_MENU = ...;
 const KEY_UNKOWN= ...;
-const /*** Colors ***/= ...;
+```
+
+### Colors
+```rust
 const LIGHTGRAY  = ...;
 const GRAY       = ...;
 const DARKGRAY   = ...;
@@ -155,8 +159,10 @@ const BLACK      = ...;
 const BLANK      = ...;
 const MAGENTA    = ...;
 const WIN98_BG   = ...;
+```
 
-/*** Functions ***/
+### Functions
+```rust
 fn clear(color: Color)
 fn text(text: str, x: f32, y: f32, size: f32, tint: Color)
 fn circle(x: f32, y: f32, r: f32, color: Color)
@@ -196,8 +202,10 @@ type Color   = ...;
 type Key     = ...;
 type Texture = ...;
 type Mouse   = ...;
+```
 
-/*** Methods ***/
+### Methods
+```rust
 impl Texture {
 	fn width(this) -> f32
 	fn height(this) -> f32
