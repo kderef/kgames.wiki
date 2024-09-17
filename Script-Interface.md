@@ -1,11 +1,10 @@
 # The Scripting Interface
----
 
 The scripting interface exposes multiple functions, both from macroquad and custom ones.
 It also exposes a list of constants (KeyCode, Color, Vec2, Rect, ...), for easy use.
 
-### Constants
-**Colors**
+## Constants
+### Colors
 - LIGHTGRAY
 - GRAY
 - DARKGRAY
@@ -33,7 +32,7 @@ It also exposes a list of constants (KeyCode, Color, Vec2, Rect, ...), for easy 
 - MAGENTA
 - WIN98_BG
 
-**KeyCodes**
+### KeyCodes
 - KEY_SPACE 
 - KEY_APOSTROPHE 
 - KEY_COMMA 
