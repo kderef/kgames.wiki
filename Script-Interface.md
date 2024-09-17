@@ -204,7 +204,7 @@ struct Rect  { x: f32, y: f23, w: f32, h: f32 }
 struct Color { r: f32, g: f23, b: f32, a: f32 }
 struct Texture { ... } // Private
 // Enums
-enum Key   { ... }   // Private
+enum Key   { ... }   // Private, use the KEY_* constants instead.
 enum Mouse { Left = 0, Middle = 1, Right = 2, Unknown = 255 }
 ``` 
 
