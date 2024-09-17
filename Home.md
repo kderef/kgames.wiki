@@ -1,2 +1,4 @@
-Welcome to the kgames wiki!
-- TODO
+# Welcome to the kgames wiki!
+
+### Quickstart
+- [Scripting Interface](Scripting-Interface)
