@@ -155,3 +155,36 @@ It also exposes a list of constants (KeyCode, Color, Vec2, Rect, ...), for easy 
 - KEY_MENU 
 - KEY_UNKOWN
 ---
+## Functions
+```rust
+clear(color: Color)
+text(text: str, x: f32, y: f32, size: f32, tint: Color)
+circle(x: f32, y: f32, r: f32, color: Color)
+line(x1: f32, y1: f32, x2: f32, y: f32, thickness: f32, color: Color)
+triangle(v1: Vec2, v2: Vec2, v3: Vec3, color: Color)
+rectangle(x: f32, y: f32, w: f32, h: f32, color: Color)
+rectangle_lines(x: f32, y: f32, w: f32, h: f32, thickness: f32, color: Color)
+msgbox(title: str, content: str)
+overlaps(self: Rect, other: Rect) -> bool
+texture(texture: &Texture, x: f32, y: f32, tint: Color)
+texture(name: str, x: f32, y: f32, tint: Color) -> Result<()>
+texture_ex(texture: &Texture, x: f32, y: f32, tint: Color, dest_size: Vec2, rotation: f32)
+texture_pro(texture: &Texture, x: f32, y: f32, tint: Color, dest_size: Vec2, source: Rect, rotation: f32, pivot: Vec2)
+load_texture(path: str) -> Result<&Texture>
+get_texture(name: str) -> Result<&Texture>
+deltatime() -> f32
+screen_width() -> f32
+screen_height() -> f32
+last_keypress() -> Option<Key>
+key_down(key: Key) -> bool
+key_pressed(key: Key) -> bool
+key_released(key: Key) -> bool
+mouse_down(mb: MouseButton) -> bool
+mouse_pressed(mb: MouseButton) -> bool
+mouse_released(mb: MouseButton) -> bool
+fps() -> i32
+vec2(x: f32, y: f32) -> Vec2
+vec3(x: f32, y: f32, z: f32) -> Vec3
+rect(x: f32, y: f32, w: f32, h: f32) -> Rect
+color(r: f32, g: f32, b: f32, a: f32) -> Color
+```
