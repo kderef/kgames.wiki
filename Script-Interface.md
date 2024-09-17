@@ -128,7 +128,9 @@ const KEY_RIGHTALT = ...;
 const KEY_RIGHTSUPER = ...;
 const KEY_MENU = ...;
 const KEY_UNKOWN= ...;
-const /*** Colors ***/= ...;
+
+
+/*** Colors ***/
 const LIGHTGRAY  = ...;
 const GRAY       = ...;
 const DARKGRAY   = ...;
