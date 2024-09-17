@@ -197,13 +197,15 @@ fn color(r: f32, g: f32, b: f32, a: f32) -> Color
 
 ### Types
 ```rust
-type Vec2    = struct { x: f32, y: f32 };
-type Vec3    = struct { x: f32, y: f32, z: f32 };
-type Rect    = struct { x: f32, y: f23, w: f32, h: f32 };
-type Color   = struct { r: f32, g: f23, b: f32, a: f32 };
-type Key     = enum { ... };   // private
-type Texture = struct { ... }; //private
-type Mouse   = enum { Left = 0, Middle = 1, Right = 2, Unknown = 255 };
+// Structs
+struct Vec2. { x: f32, y: f32 }
+struct Vec3  { x: f32, y: f32, z: f32 }
+struct Rect  { x: f32, y: f23, w: f32, h: f32 }
+struct Color { r: f32, g: f23, b: f32, a: f32 }
+struct Texture { ... } // Private
+// Enums
+enum Key   { ... }   // Private
+enum Mouse { Left = 0, Middle = 1, Right = 2, Unknown = 255 }
 ``` 
 
 ### Methods
