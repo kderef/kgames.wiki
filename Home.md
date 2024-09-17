@@ -2,4 +2,4 @@
 
 ### Quickstart
 - [Scripting Interface](Scripting-Interface)
-- [README](..)
+- [README](../blob/main/README.md)
